@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { siteConfig } from "@/lib/content/site";
 
-const ULTIMA_ACTUALIZACION = "22 de noviembre de 2026";
+const ULTIMA_ACTUALIZACION = "1 de diciembre de 2026";
 
 export const metadata: Metadata = {
   title: "Política de privacidad de ClicNet",
@@ -137,10 +137,11 @@ export default function PrivacidadPage() {
                 cliente correspondiente.
               </li>
               <li>
-                Enviar mensajes automáticos de atención (respuestas a consultas
-                frecuentes, horarios, precios, reservas, recordatorios)
-                configurados por la sede, siempre con posibilidad de derivar a
-                una persona.
+                En WhatsApp, cuando la sede lo configura, responder en forma
+                automática consultas frecuentes (horarios, precios, reservas) y
+                enviar recordatorios, siempre con posibilidad de derivar a una
+                persona. En Instagram y Messenger las respuestas las escribe una
+                persona del equipo de la sede.
               </li>
               <li>Gestionar membresías, reservas y cobros.</li>
               <li>
@@ -171,12 +172,6 @@ export default function PrivacidadPage() {
                 <strong>Proveedores de infraestructura:</strong> servidores y
                 bases de datos alojados en Railway (puede implicar transferencia
                 internacional, principalmente a Estados Unidos).
-              </li>
-              <li>
-                <strong>Proveedores de inteligencia artificial:</strong> cuando
-                la sede activa respuestas automáticas, el texto necesario para
-                generar la respuesta se procesa con proveedores como Anthropic.
-                No se usa para entrenar modelos.
               </li>
               <li>
                 <strong>Procesadores de pago:</strong> Mercado Pago, para cobros
